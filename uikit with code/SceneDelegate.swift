@@ -20,7 +20,9 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         
         window = UIWindow(windowScene: windowScene)
         
-        window?.rootViewController = ViewController()
+        let navigationController = UINavigationController(rootViewController: TableViewController())
+        
+        window?.rootViewController = navigationController
         
         window?.makeKeyAndVisible()
     }
